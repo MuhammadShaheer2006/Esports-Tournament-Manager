@@ -10,6 +10,7 @@ Open a terminal in VS Code and paste the 6 files in individual modules along wit
 Execute main.py to run the program with the default data values or add your own on top of them
 # Example Usage
 An example of the program is given below
+```
 1. Add team
 2. Add player to team
 3. Create matches
@@ -21,7 +22,7 @@ An example of the program is given below
 9. Change player role
 0. Save and exit
 Choose an option: 5
-```
+
                Team  Wins  Losses  Points  
         FaZe Vegas     4       0      12  
        OpTic Texas     3       2       9  
