@@ -1,12 +1,12 @@
 # Esports-Tournament-Manager
 Menu driven Python program which manages teams, players, matches, and standings by using real Call Of Duty League Championships 2026 data
 # Installation
-1 - You must have [Python 3.8 or newer] (https://www.python.org/downloads/)  
+1 - You must have [Python 3.8 or newer](https://www.python.org/downloads/)  
 2 - Download or Clone the repository  
 3 - Install the external library Pandas  
 pip install pandas
 # Running the program 
-Open a terminal in VS Code and paste the 6 files in individual modules along with a data folder that holds the 3 data files (teams.csv, matches.csv, players.csv).
+Open a terminal in VS Code and paste the 6 files in individual modules along with a data folder that holds the 3 data files (teams.csv, matches.csv, players.csv).  
 Execute main.py to run the program with the default data values or add your own on top of them
 # Example Usage
 An example of the program is given below
@@ -22,7 +22,7 @@ An example of the program is given below
 0. Save and exit
 Choose an option: 5
 
-      '''         Team  Wins  Losses  Points  
+      ```         Team  Wins  Losses  Points  
         FaZe Vegas     4       0      12  
        OpTic Texas     3       2       9  
     Riyadh Falcons     3       2       9  
@@ -30,7 +30,7 @@ Paris Gentle Mates     2       2       6
     Miami Heretics     1       2       3  
       G2 Minnesota     1       2       3  
        Toronto KOI     0       2       0  
-        LA Thieves     0       2       0 ''' 
+        LA Thieves     0       2       0  ```
 
 Invalid actions give a clear message instead of crashing:
 
