@@ -2,7 +2,6 @@
 Menu driven Python program which manages teams, players, matches, and standings by using real Call Of Duty League Championships 2026 data
 # Installation
 1 - You must have [Python 3.8 or newer] (https://www.python.org/downloads/)
-'''
 2 - Download or Clone the repository
 3 - Install the external library Pandas
 pip install pandas
@@ -22,15 +21,15 @@ An example of the program is given below
 9. Change player role
 0. Save and exit
 Choose an option: 5
-              Team  Wins  Losses  Points
-        FaZe Vegas     4       0      12
-       OpTic Texas     3       2       9
-    Riyadh Falcons     3       2       9
+Team  Wins  Losses  Points
+FaZe Vegas             4       0      12
+OpTic Texas            3       2       9
+Riyadh Falcons         3       2       9
 Paris Gentle Mates     2       2       6
-    Miami Heretics     1       2       3
-      G2 Minnesota     1       2       3
-       Toronto KOI     0       2       0
-        LA Thieves     0       2       0
+Miami Heretics         1       2       3
+G2 Minnesota           1       2       3
+Toronto KOI            0       2       0
+LA Thieves             0       2       0
 
 
 Invalid actions give a clear message instead of crashing:
