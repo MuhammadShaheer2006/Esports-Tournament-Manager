@@ -21,8 +21,8 @@ An example of the program is given below
 9. Change player role
 0. Save and exit
 Choose an option: 5
-
-      ```         Team  Wins  Losses  Points  
+```
+               Team  Wins  Losses  Points  
         FaZe Vegas     4       0      12  
        OpTic Texas     3       2       9  
     Riyadh Falcons     3       2       9  
@@ -30,8 +30,8 @@ Paris Gentle Mates     2       2       6
     Miami Heretics     1       2       3  
       G2 Minnesota     1       2       3  
        Toronto KOI     0       2       0  
-        LA Thieves     0       2       0  ```
-
+        LA Thieves     0       2       0  
+```
 Invalid actions give a clear message instead of crashing:
 
 Choose an option: 4  
