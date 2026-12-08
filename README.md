@@ -1,12 +1,9 @@
 # Esports-Tournament-Manager
 Menu driven Python program which manages teams, players, matches, and standings by using real Call Of Duty League Championships 2026 data
 # Installation
-1 - You must have [Python 3.8 or newer] (https://www.python.org/downloads/)
-
-2 - Download or Clone the repository
-
-3 - Install the external library Pandas
-
+1 - You must have [Python 3.8 or newer] (https://www.python.org/downloads/)  
+2 - Download or Clone the repository  
+3 - Install the external library Pandas  
 pip install pandas
 # Running the program 
 Open a terminal in VS Code and paste the 6 files in individual modules along with a data folder that holds the 3 data files (teams.csv, matches.csv, players.csv).
