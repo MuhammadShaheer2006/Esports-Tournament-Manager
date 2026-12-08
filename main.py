@@ -50,7 +50,7 @@ def get_player(tournament):
 def main():
     """Loads the data and runs the menu until the user exits it themselves"""
     try:
-        tournament = load_data("Winter Esports Cup")
+        tournament = load_data("Call Of Duty Championship League 2026")
     except (ValueError, IndexError):
         print("The data files are damaged. Fix or delete the data folder.")
         sys.exit(1)
